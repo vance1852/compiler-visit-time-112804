@@ -1,0 +1,6 @@
+zone local = venue-clock
+window base = weekly Sat 22:00..02:00 next_day
+window evening = after match.end + 2h for 60m
+except evening on closed-day
+resolve repeated local = earlier
+resolve skipped local = pending

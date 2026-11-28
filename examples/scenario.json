@@ -1,0 +1,80 @@
+{
+  "clock": [
+    {
+      "at": "2030-10-27T01:00Z",
+      "offset_before": 120,
+      "offset_after": 60
+    },
+    {
+      "at": "2031-03-30T01:00Z",
+      "offset_before": 60,
+      "offset_after": 120
+    }
+  ],
+  "games": [
+    {
+      "match": "M1",
+      "end": null
+    },
+    {
+      "match": "M1",
+      "end": "2030-10-26T23:40Z",
+      "rev": 2
+    },
+    {
+      "match": "M2",
+      "end": "2030-10-27T00:40Z",
+      "rev": 1
+    }
+  ],
+  "closures": [
+    "2030-10-27"
+  ],
+  "machines": {
+    "K1": {
+      "max_windows": 2,
+      "horizon_days": 2
+    },
+    "K2": {
+      "max_windows": 8,
+      "horizon_days": 7
+    }
+  },
+  "visits": [
+    {
+      "ticket": "T1",
+      "machine": "K1",
+      "table": "old",
+      "arrival": "2030-10-27T01:45Z",
+      "state": "accepted"
+    },
+    {
+      "ticket": "T2",
+      "machine": "K2",
+      "table": "new",
+      "state": "released"
+    },
+    {
+      "ticket": "T3",
+      "machine": "K1",
+      "state": "migration_unknown",
+      "table": "new"
+    }
+  ],
+  "local_probes": [
+    "2030-10-27T02:15",
+    "2031-03-30T02:15"
+  ],
+  "local_exceptions": [
+    {
+      "day": "2030-10-27",
+      "window": "02:15..03:00",
+      "policy": "earlier"
+    },
+    {
+      "day": "2031-03-30",
+      "window": "02:15..03:00",
+      "policy": "pending"
+    }
+  ]
+}
